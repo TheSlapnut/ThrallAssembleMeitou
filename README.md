@@ -42,7 +42,7 @@ dotnet build source -c Release
 For another Meitou version, add `-p:MeitouDir=<folder with MeitouClient.dll>`. Then copy
 `source\bin\Release\net11.0\ThrallAssemble.Meitou.dll` into the `ThrallAssembleMeitou` folder.
 
-The DLL in this repo is built from this source without a debug path, so it is not byte-identical to the Workshop one.
+The DLL in this repo is the same one as on the Workshop.
 
 ## Credits
 
