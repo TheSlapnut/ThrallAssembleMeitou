@@ -49,4 +49,9 @@ The DLL in this repo is built from this source without a debug path, so it is no
 - Original mod: [Thrall Assembling](https://steamcommunity.com/sharedfiles/filedetails/?id=3777206966) by **luckyren** (Rokeshi). The idea, the
   kit and its icon are theirs. The port is shared with their permission.
 
-No open-source license is given here. For any use beyond playing the mod, ask the original author too.
+## License
+
+The port's own code (`source` and `ThrallAssemble.Meitou.dll`) is under the GNU General Public License, version 3 or, at your option, any
+later version. The text is in [LICENSE](LICENSE).
+
+It does not cover luckyren's work: the kit's icon and the original mod data that `ThrallAssembleMeitou.mod` is based on. For those, ask luckyren.
