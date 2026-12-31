@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<ModData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <id>3866977530</id>
+  <mod>ThrallAssembleMeitou</mod>
+  <title>[Meitou Client] Thrall Assembling Port</title>
+  <tags>
+    <string>Gameplay</string>
+  </tags>
+  <visibility>0</visibility>
+  <lastUpdate>2026-12-30T23:33:07.6712803-05:00</lastUpdate>
+</ModData>

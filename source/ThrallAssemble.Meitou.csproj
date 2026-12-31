@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <AssemblyName>ThrallAssemble.Meitou</AssemblyName>
+    <RootNamespace>ThrallAssemble.Meitou</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- The installed game to compile against; override with -p:MeitouDir=... -->
+    <MeitouDir Condition="'$(MeitouDir)' == ''">$(LOCALAPPDATA)\Meitou\versions\0.59.2</MeitouDir>
+  </PropertyGroup>
+
+  <!-- The game supplies these at run time, so none are copied to the output. -->
+  <ItemGroup>
+    <Reference Include="MeitouClient" HintPath="$(MeitouDir)\MeitouClient.dll" Private="false" />
+    <Reference Include="Meitou.Simulation" HintPath="$(MeitouDir)\Meitou.Simulation.dll" Private="false" />
+    <Reference Include="Meitou.Core" HintPath="$(MeitouDir)\Meitou.Core.dll" Private="false" />
+    <Reference Include="Meitou.Data" HintPath="$(MeitouDir)\Meitou.Data.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(MeitouDir)\0Harmony.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

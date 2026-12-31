@@ -1,0 +1,8 @@
+{
+  "id": "thrall-assemble",
+  "version": "1.0.0",
+  "apiVersion": 11,
+  "gameVersion": ">=0.59.2",
+  "assemblies": ["ThrallAssemble.Meitou.dll"],
+  "entry": "ThrallAssemble.Meitou.ThrallAssembleMod"
+}
